@@ -11,7 +11,7 @@ tag = release["tag_name"]
 sums_url = next(a["browser_download_url"] for a in release["assets"] if a["name"] == "SHA256SUMS.txt")
 sums = dict(
     (name.lstrip("*"), digest)
-    for digest, name in (l.split() for l in urllib.request.urlopen(sums_url).read().decode().splitlines())
+    for digest, name in (l.split() for l in urllib.request.urlopen(sums_url, timeout=60).read().decode().splitlines())
 )
 name = f"codelens-{tag}-windows-x86_64"
 manifest = {
