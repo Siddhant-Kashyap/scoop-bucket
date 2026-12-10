@@ -1,0 +1,32 @@
+{
+    "version": "0.1.0",
+    "description": "Fast, read-first code viewer for reviewing what AI agents change",
+    "homepage": "https://github.com/Siddhant-Kashyap/codelens",
+    "license": "MIT|Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Siddhant-Kashyap/codelens/releases/download/v0.1.0/codelens-v0.1.0-windows-x86_64.zip",
+            "hash": "072ddd6abc6d103bed0b7b6cec5eae084ebf325ef5e2553adf5dfd37c5269b4c",
+            "extract_dir": "codelens-v0.1.0-windows-x86_64"
+        }
+    },
+    "bin": "codelens.exe",
+    "shortcuts": [
+        [
+            "codelens.exe",
+            "codelens"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Siddhant-Kashyap/codelens/releases/download/v$version/codelens-v$version-windows-x86_64.zip",
+                "extract_dir": "codelens-v$version-windows-x86_64"
+            }
+        },
+        "hash": {
+            "url": "https://github.com/Siddhant-Kashyap/codelens/releases/download/v$version/SHA256SUMS.txt"
+        }
+    }
+}
