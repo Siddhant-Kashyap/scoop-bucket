@@ -1,13 +1,13 @@
 {
-    "version": "0.4.0",
+    "version": "0.4.1",
     "description": "Fast, read-first code viewer for reviewing what AI agents change",
     "homepage": "https://github.com/Siddhant-Kashyap/codelens",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Siddhant-Kashyap/codelens/releases/download/v0.4.0/codelens-v0.4.0-windows-x86_64.zip",
-            "hash": "d08a93cdd4210af88af708a550c21891d8e4f909f7b175f5706823b0ec90de23",
-            "extract_dir": "codelens-v0.4.0-windows-x86_64"
+            "url": "https://github.com/Siddhant-Kashyap/codelens/releases/download/v0.4.1/codelens-v0.4.1-windows-x86_64.zip",
+            "hash": "6e3c2398a23d0205107264e96f28c22506e8ffd95b2cb289c761b024e117a52b",
+            "extract_dir": "codelens-v0.4.1-windows-x86_64"
         }
     },
     "bin": "codelens.exe",
